@@ -1,17 +1,15 @@
 class Solution {
     public int sumOfUnique(int[] nums) {
-        int hash[] = new int[256];
-        int sum = 0;
+        Map<Integer,Integer> map = new HashMap();
         for(int i = 0 ; i < nums.length; i++) {
-            if(hash[nums[i]] == 0)
-            {
-                sum += nums[i];
-            } else if(hash[nums[i]] == 1) {
-                sum -= nums[i];
-            }
-            hash[nums[i]]++;
+            map.put(nums[i], map.getOrDefault(nums[i],0)+1);
         }
-        return sum;
-        
+        int sum = 0; 
+        for(Map.Entry<Integer,Integer>entry : map.entrySet()) {
+            if(entry.getValue() == 1) {
+                sum += entry.getKey();
+            }
+        }
+    return sum; 
     }
 }
