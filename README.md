@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1323-maximum-69-number](https://github.com/kopperaVinith/maximum69/tree/master/1323-maximum-69-number) |
+| [3894-traffic-signal-color](https://github.com/kopperaVinith/maximum69/tree/master/3894-traffic-signal-color) |
 ## Greedy
 |  |
 | ------- |
@@ -23,4 +24,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1748-sum-of-unique-elements](https://github.com/kopperaVinith/maximum69/tree/master/1748-sum-of-unique-elements) |
+## String
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/kopperaVinith/maximum69/tree/master/3894-traffic-signal-color) |
+## Simulation
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/kopperaVinith/maximum69/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
