@@ -15,10 +15,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/kopperaVinith/maximum69/tree/master/0049-group-anagrams) |
 | [1748-sum-of-unique-elements](https://github.com/kopperaVinith/maximum69/tree/master/1748-sum-of-unique-elements) |
 ## Hash Table
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/kopperaVinith/maximum69/tree/master/0049-group-anagrams) |
 | [1748-sum-of-unique-elements](https://github.com/kopperaVinith/maximum69/tree/master/1748-sum-of-unique-elements) |
 ## Counting
 |  |
@@ -27,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/kopperaVinith/maximum69/tree/master/0049-group-anagrams) |
 | [3894-traffic-signal-color](https://github.com/kopperaVinith/maximum69/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
@@ -40,4 +43,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/kopperaVinith/maximum69/tree/master/0278-first-bad-version) |
+## Sorting
+|  |
+| ------- |
+| [0049-group-anagrams](https://github.com/kopperaVinith/maximum69/tree/master/0049-group-anagrams) |
 <!---LeetCode Topics End-->
